@@ -1,0 +1,38 @@
+/* This makes the whole page look clean */
+.App {
+  text-align: center;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* This styles your Hero section (The big blue part) */
+header {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #646cff 0%, #3f46d3 100%);
+  color: white;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  margin-bottom: 10px;
+}
+
+/* This styles your About section */
+section {
+  padding: 60px 20px;
+  background-color: white;
+}
+
+/* This styles the button you created in Hero.jsx */
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  border-radius: 5px;
+  border: none;
+  background-color: white;
+  color: #646cff;
+  cursor: pointer;
+  font-weight: bold;
+}
